@@ -56,7 +56,7 @@
         <span class="wordmark"><span class="badge">M</span> MAHJ Learn</span>
         <h1>Privacy Policy</h1>
         <dl class="meta">
-          <dt>Effective date</dt><dd>November 9, 2026</dd>
+          <dt>Effective date</dt><dd>December 17, 2026</dd>
           <dt>Developer</dt><dd>MAHJ Learn (independent developer)</dd>
           <dt>Contact</dt><dd><a href="mailto:mahj_learn@outlook.com">mahj_learn@outlook.com</a></dd>
         </dl>
@@ -67,8 +67,8 @@
       <p>This policy describes what data the app and its third-party service providers handle. It distinguishes clearly between what the <strong>app itself</strong> stores on your device and what <strong>third-party SDKs</strong> may process.</p>
       <p><strong>Affiliation notice:</strong> MAHJ Learn is an independent educational app and is <strong>not affiliated with, endorsed by, or sponsored by the National Mah Jongg League (NMJL)</strong>. All trademarks and the annual NMJL card are the property of their respective owners.</p>
 
-      <h2>2. Data the app itself collects: none</h2>
-      <p>The app has <strong>no accounts, developer-operated servers, first-party analytics, crash reporting, or telemetry</strong>. Embedded advertising and purchase services may process the data described in Section 3.</p>
+      <h2>2. Data the app itself collects</h2>
+      <p>The app has <strong>no accounts, first-party analytics, crash reporting, or telemetry</strong>, and gameplay itself never contacts a server of ours. The only case in which you can choose to send information you typed to our redemption service is the optional order redemption described in Section 2.1. Embedded advertising and purchase services may process the data described in Section 3.</p>
       <ul>
         <li>All of your progress, settings and preferences are stored <strong>locally on your device only</strong>, using the WebView storage known as <code>localStorage</code>.</li>
         <li>Your progress never leaves your device. It is not uploaded, synced or backed up anywhere.</li>
@@ -76,8 +76,19 @@
       </ul>
       <p>Audio files used by the app are bundled locally inside the app and do not transmit anything.</p>
 
+      <h3>2.1 Optional order redemption</h3>
+      <p>If you bought a JALBERO American Mahjong Mat (a JALBERO × My Love Mahjong collaboration) from a retailer and want the included Full Version, you may enter <strong>an email address and the retailer's order number</strong> in the app (Settings &rarr; Redeem with email and order number) or on our website. This is optional: everything else in the app works without it.</p>
+      <ul>
+        <li><strong>What is sent:</strong> the email address and order number you type, plus a hashed form of your IP address for abuse prevention.</li>
+        <li><strong>What is stored on our redemption service:</strong> the order number, the claim status, and <strong>SHA-256 hashes</strong> of your email address and IP address. We do not store the plaintext email address on the server, and we never receive your name, address, or payment details from the retailer.</li>
+        <li><strong>Why:</strong> to verify that the order is genuine, to unlock the Full Version (a RevenueCat entitlement) on your devices, to restore it after reinstalling, and to revoke it if the order is refunded.</li>
+        <li><strong>Retention and deletion:</strong> redemption records are kept while the order can still be restored and for refund/dispute handling. Email us at <a href="mailto:mahj_learn@outlook.com">mahj_learn@outlook.com</a> to request deletion of your redemption record; the order will stay marked as used so it cannot be redeemed again.</li>
+        <li><strong>No marketing:</strong> we do not send marketing email, and we do not use this address for anything other than the redemption you requested.</li>
+      </ul>
+      <p>App builds that do not include the redemption entry never contact this service.</p>
+
       <h2>3. Third-party services</h2>
-      <p>Although the app itself collects nothing, the following third-party services embedded in the app may process limited data as described. (This section applies once these services are enabled in the version of the app you are using; if a service is not active in your build, it processes no data.) We do not control these services; please review their own privacy policies.</p>
+      <p>Other than the optional redemption record described in Section 2.1, the app itself sends nothing of yours to a server of ours. The following third-party services embedded in the app may process limited data as described. (This section applies once these services are enabled in the version of the app you are using; if a service is not active in your build, it processes no data.) We do not control these services; please review their own privacy policies.</p>
 
       <h3>3.1 Google AdMob (advertising) and on-device sharing</h3>
       <p>The free tier can be paid at its checkpoints with <strong>rewarded video ads</strong>. A rewarded video ad is a short video advertisement supplied by Google AdMob. The free tier asks for one at a checkpoint: the break between the Charleston and play, the next game of the day, another Hand Spotter round, or the third and later sections of the card. Watching the video earns the unlock; closing it early earns nothing. When ads are requested, Google may process:</p>
@@ -115,6 +126,7 @@
         <li>The app does not sell your personal information.</li>
         <li>Google processes the limited device, location, interaction, advertising, and diagnostic data described in Section 3.1 to provide and measure ads. RevenueCat processes purchase and entitlement data as described in Section 3.2 to verify and restore the Full Version.</li>
         <li>If you tap <strong>Share instead</strong> at a checkpoint, you send the puzzle card yourself through your device's share sheet. Nothing is posted by the app, and we receive no copy of the image, no recipient and no confirmation of that share.</li>
+        <li>If you redeem a retail order, our redemption service stores the order number, claim status, and hashes of your email address and IP address as described in Section 2.1. We do not sell it and do not share it with the retailer.</li>
         <li>We have no access to your on-device game progress. Apple or Google processes the payment; we do not receive your payment card details.</li>
       </ul>
 
@@ -122,7 +134,7 @@
       <ul>
         <li><strong>Local data:</strong> delete the app or clear its storage to erase all locally stored progress.</li>
         <li><strong>Ad identifiers:</strong> reset/delete the Android advertising ID in device settings; on iOS, decline tracking in the ATT prompt or reset the advertising identifier in Settings → Privacy → Tracking.</li>
-        <li><strong>EEA / UK / Switzerland:</strong> you may withdraw or change your ads consent at any time through the in-app "Ad privacy options" entry. You also have GDPR rights (access, erasure, etc.). However, because we store no personal data about you on any server, in most cases there is no data for us to access or delete; requests relating to ad data should be directed to Google per its privacy policy.</li>
+        <li><strong>EEA / UK / Switzerland:</strong> you may withdraw or change your ads consent at any time through the in-app "Ad privacy options" entry. You also have GDPR rights (access, erasure, etc.). Gameplay data is not stored on our servers, so in most cases the only server-side record is the optional redemption record in Section 2.1, which you can ask us to delete; requests relating to ad data should be directed to Google per its privacy policy.</li>
         <li><strong>Purchases:</strong> purchase records are handled by Apple/Google and RevenueCat under their respective policies.</li>
       </ul>
 
