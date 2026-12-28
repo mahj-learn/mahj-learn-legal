@@ -56,7 +56,7 @@
         <span class="wordmark"><span class="badge">M</span> MAHJ Learn</span>
         <h1>Privacy Policy</h1>
         <dl class="meta">
-          <dt>Effective date</dt><dd>December 17, 2026</dd>
+          <dt>Effective date</dt><dd>December 29, 2026</dd>
           <dt>Developer</dt><dd>MAHJ Learn (independent developer)</dd>
           <dt>Contact</dt><dd><a href="mailto:mahj_learn@outlook.com">mahj_learn@outlook.com</a></dd>
         </dl>
@@ -68,7 +68,7 @@
       <p><strong>Affiliation notice:</strong> MAHJ Learn is an independent educational app and is <strong>not affiliated with, endorsed by, or sponsored by the National Mah Jongg League (NMJL)</strong>. All trademarks and the annual NMJL card are the property of their respective owners.</p>
 
       <h2>2. Data the app itself collects</h2>
-      <p>The app has <strong>no accounts, first-party analytics, crash reporting, or telemetry</strong>, and gameplay itself never contacts a server of ours. The only case in which you can choose to send information you typed to our redemption service is the optional order redemption described in Section 2.1. Embedded advertising and purchase services may process the data described in Section 3.</p>
+      <p>The app has <strong>no accounts</strong>. It sends <strong>anonymous, aggregate usage analytics and crash diagnostics</strong> as described in Section 2.2; gameplay itself never contacts a server of ours. The only case in which you can choose to send information you typed to our redemption service is the optional order redemption described in Section 2.1. Embedded advertising and purchase services may process the data described in Section 3.</p>
       <ul>
         <li>All of your progress, settings and preferences are stored <strong>locally on your device only</strong>, using the WebView storage known as <code>localStorage</code>.</li>
         <li>Your progress never leaves your device. It is not uploaded, synced or backed up anywhere.</li>
@@ -86,6 +86,18 @@
         <li><strong>No marketing:</strong> we do not send marketing email, and we do not use this address for anything other than the redemption you requested.</li>
       </ul>
       <p>App builds that do not include the redemption entry never contact this service.</p>
+
+      <h3>2.2 Anonymous usage analytics and crash diagnostics</h3>
+      <p>To understand how the app is used, how often it is opened, which screens are visited, and whether key features work, the app uses <strong>Google Analytics for Firebase</strong> and <strong>Firebase Crashlytics</strong>. This data is <strong>anonymous and aggregate</strong>: we do not send your email address, order number, purchase receipt, advertising ID, name, or any other identifier that could identify you, and we do not create a user profile.</p>
+      <ul>
+        <li><strong>What the app logs:</strong> app open and session start; screen names (home, practice table, Hand Spotter, Learn, card, mistakes); and a small set of feature events such as paywall shown, rewarded ad result, purchase or restore result, and manual redemption result. Event parameters are limited to short technical values (for example the screen name or a result type); no personal data or free text is included.</li>
+        <li><strong>What the analytics SDK may also collect:</strong> a randomly generated app-instance identifier, device model and operating-system version, app version, language, and an approximate country or region derived from the IP address. The raw IP address is not stored by us; ad-ID collection by the analytics SDK is disabled on Android (<code>google_analytics_adid_collection_enabled=false</code>) and IDFV collection is disabled on iOS, and analytics data is not used for advertising.</li>
+        <li><strong>Crash diagnostics:</strong> if the app crashes or a handled error occurs, a crash report containing the stack trace, device model, operating-system version, app version, and the app state at the time of the crash is sent to Crashlytics. Crash reports contain no personal data.</li>
+        <li><strong>Consent:</strong> analytics collection is <strong>off by default</strong> until the consent decision is known. In the EEA, UK, and Switzerland, analytics storage is enabled only after you give consent in the same Google UMP consent form used for ads; you can withdraw it at any time through "Ad privacy options" in Settings. Elsewhere, analytics storage is enabled after the UMP check confirms no consent is required.</li>
+        <li><strong>Retention:</strong> Firebase Analytics event data is kept for 14 months and then automatically deleted by Google. Crashlytics reports are retained by Firebase according to its retention policy.</li>
+        <li><strong>Why:</strong> to measure installs, opens, retention, and feature usage in aggregate, so we can fix crashes and improve the app.</li>
+      </ul>
+      <p>Google's analytics privacy information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noreferrer">firebase.google.com/support/privacy</a></p>
 
       <h2>3. Third-party services</h2>
       <p>Other than the optional redemption record described in Section 2.1, the app itself sends nothing of yours to a server of ours. The following third-party services embedded in the app may process limited data as described. (This section applies once these services are enabled in the version of the app you are using; if a service is not active in your build, it processes no data.) We do not control these services; please review their own privacy policies.</p>
@@ -111,15 +123,19 @@
       <p>The app's one-time purchase is managed through RevenueCat, which processes <strong>purchase and entitlement data</strong> (e.g., transaction identifiers and whether you own the app's Full Version) so the app can verify and restore your purchase across devices and reinstalls. RevenueCat acts on behalf of the app developer; Apple or Google processes the actual payment, and we do not receive your payment card details.</p>
       <p>RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noreferrer">revenuecat.com/privacy</a></p>
 
+      <h3>3.3 Google Analytics for Firebase and Firebase Crashlytics (anonymous analytics and crash diagnostics)</h3>
+      <p>The app uses Google Analytics for Firebase and Firebase Crashlytics to collect the anonymous, aggregate usage and crash data described in Section 2.2. Google processes this data on our behalf under the Firebase terms and privacy policy (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noreferrer">firebase.google.com/support/privacy</a>). We do not use analytics data for advertising, do not link it to your identity, and do not share it with anyone else.</p>
+
       <h2>4. Advertising identifiers, consent, and tracking</h2>
       <ul>
         <li><strong>Android:</strong> the Google Mobile Ads SDK uses the Android Advertising ID (AAID) to deliver and measure ads. You can reset or delete it in device settings, and the SDK respects your "opt out of ads personalization" setting.</li>
         <li><strong>iOS:</strong> Apple's App Tracking Transparency (ATT) framework governs access to the IDFA. If you decline the ATT prompt (or no prompt is shown), the IDFA is unavailable to the app; contextual ads may still be shown. Where the ATT prompt is used, its purpose is explained in the system dialog.</li>
         <li><strong>EEA / UK / Switzerland:</strong> before ads are served, the app uses Google's User Messaging Platform (UMP) consent form to ask for your consent for ads personalization and the use of identifiers/local storage, as required by Google's EU user consent policy. You can change your choice at any time via the "Ad privacy options" entry in the app's settings.</li>
+        <li><strong>Analytics consent:</strong> anonymous analytics storage follows the same UMP consent decision. In the EEA, UK, and Switzerland it stays denied until you consent, and the same "Ad privacy options" entry lets you change it later. Outside those regions the UMP check determines that no consent is required and analytics storage is enabled. Analytics and crash data are never used for advertising, and the analytics SDK does not collect the Android advertising ID or the iOS IDFV.</li>
       </ul>
 
       <h2>5. Children's privacy</h2>
-      <p>MAHJ Learn is a general-audience game. It is <strong>not directed at children under 13</strong>, and we do not knowingly collect personal information from anyone, including children under 13. The app itself has no accounts and no data collection. If you believe a child has provided personal information through one of our third-party services, contact us at <a href="mailto:mahj_learn@outlook.com">mahj_learn@outlook.com</a> and we will address it.</p>
+      <p>MAHJ Learn is a general-audience game. It is <strong>not directed at children under 13</strong>, and we do not knowingly collect personal information from anyone, including children under 13. The app has no accounts and does not collect personal information; it records only the anonymous, aggregate usage and crash data described in Section 2.2. If you believe a child has provided personal information through one of our third-party services, contact us at <a href="mailto:mahj_learn@outlook.com">mahj_learn@outlook.com</a> and we will address it.</p>
 
       <h2>6. Data sharing and sales</h2>
       <ul>
